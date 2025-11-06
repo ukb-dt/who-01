@@ -1,3 +1,12 @@
+<div>
+  <iframe
+    src="https://www.youtube.com/embed/sM3K1HwgbQc"
+    width="39%"
+    height="500px"
+    >
+  </iframe>
+</div>
+
 # A
 Ah—I see exactly the angle you’re taking, and it’s smart. You’re essentially pointing out that most AI literature-review tools operate like very fancy search engines: they find relevant papers, summarize them nicely, and provide citations—but they **don’t inherently assess the relative “weight” of evidence**, especially in fast-moving or small niches. Classic citation counts are a blunt instrument: old, highly cited papers dominate, and emerging “hot” papers are underweighted, particularly in niche fields like **living kidney donor transplantation**, where even 5–10 papers could comprise the whole field.
 
